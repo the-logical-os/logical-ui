@@ -1,0 +1,11 @@
+prefix=@CMAKE_INSTALL_PREFIX@
+exec_prefix=${prefix}
+libdir=@LUI_PC_LIBDIR@
+includedir=@LUI_PC_INCLUDEDIR@
+
+Name: logical-ui
+Description: Reusable pure C++20 Cairo and PangoCairo Material 3 Expressive UI library
+Version: @PROJECT_VERSION@
+Requires: cairo pangocairo
+Libs: -L${libdir} -llogical-ui
+Cflags: -I${includedir}
